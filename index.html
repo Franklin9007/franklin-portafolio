@@ -97,7 +97,7 @@
   }
   .site-row{
     display:flex; align-items:center; justify-content:space-between;
-    padding:16px 0; gap:16px;
+    padding-top:16px; padding-bottom:16px; gap:16px;
   }
   .site-id{display:flex; flex-direction:column; gap:1px;}
   .site-id .name{font-weight:600; font-size:15px; letter-spacing:0.01em;}
@@ -112,7 +112,7 @@
   @media (max-width:640px){ nav.site-nav{display:none;} }
 
   /* ---------- Hero ---------- */
-  .hero{padding:76px 0 40px;}
+  .hero{padding-top:76px; padding-bottom:40px;}
   .eyebrow{
     display:inline-flex; align-items:center; gap:8px;
     font-size:11.5px; letter-spacing:0.12em; text-transform:uppercase;
@@ -225,8 +225,8 @@
     display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:64px;
   }
   .arch.steps6{grid-template-columns:repeat(3,1fr);}
-  @media (max-width:900px){ .arch{grid-template-columns:1fr 1fr;} }
-  @media (max-width:520px){ .arch{grid-template-columns:1fr;} }
+  @media (max-width:900px){ .arch, .arch.steps6{grid-template-columns:1fr 1fr;} }
+  @media (max-width:520px){ .arch, .arch.steps6{grid-template-columns:1fr;} }
   .arch-layer{
     border:1px solid var(--line); border-radius:var(--radius); padding:20px 18px;
     background:var(--surface); position:relative;
@@ -348,7 +348,7 @@
         <div class="console-cell">
           <span class="cname">Komatsu Logística</span>
           <span class="pill live">En operación</span>
-          <p>Trazabilidad de componentes de maquinaria pesada para Komatsu Mitsui, con OCR y códigos de barra.</p>
+          <p>Trazabilidad de componentes de maquinaria pesada, con OCR y códigos de barra. Iniciativa propia que usan mis compañeros.</p>
         </div>
         <div class="console-cell">
           <span class="cname">AutoTaller ERP</span>
@@ -383,8 +383,8 @@
           <p>Desarrollo Java para aplicaciones internas y de clientes. Servicios REST con Spring Boot y Maven, sobre JDK 8/11 y bases de datos MySQL, Postgres y Oracle.</p>
         </div>
         <div class="log-entry">
-          <div class="lhead"><span class="lhash mono">2021 —</span><h4>Asistente Logístico / Desarrollador Java, Komatsu Mitsui Maquinarias</h4></div>
-          <p>Construí el sistema interno de gestión logística (Java + SQL) que la empresa usa a diario. Automaticé procesos operativos, diseñé la base de datos, armé dashboards y KPIs en Power BI, e integré el sistema con SAP.</p>
+          <div class="lhead"><span class="lhash mono">2021 —</span><h4>Asistente Logístico, Komatsu Mitsui Maquinarias</h4></div>
+          <p>Por iniciativa propia desarrollé un sistema de gestión logística (Java + SQL) que mis compañeros usan en su trabajo. Diseñé la base de datos, automaticé tareas manuales y armé dashboards y KPIs en Power BI. En el puesto trabajo con SAP.</p>
         </div>
         <div class="log-entry">
           <div class="lhead"><span class="lhash mono">2016 – 2021</span><h4>Asistente Logístico, Productos Paraíso del Perú S.A.C.</h4></div>
@@ -394,7 +394,7 @@
 
       <p class="subhead">Educación</p>
       <div class="case-meta mono" style="grid-template-columns:1fr 1fr;">
-        <div><div class="k">En curso</div><div class="v">Bachiller en Ingeniería de Sistemas — Cibertec</div></div>
+        <div><div class="k">En curso</div><div class="v">Ingeniería de Sistemas — Cibertec</div></div>
         <div><div class="k">2019</div><div class="v">Técnico en Administración Industrial — SENATI</div></div>
       </div>
 
@@ -426,7 +426,7 @@
       <div class="section-head">
         <span class="eyebrow mono">Caso de estudio 01</span>
         <h2>TPV-Minimarket</h2>
-        <p>Un punto de venta multi-cliente para bodegas y minimarkets peruanos, con facturación electrónica ante SUNAT. Cada negocio corre su propia instancia aislada — su propia base de datos, su propio dominio — desplegada con un script que yo mismo construí. Ya tiene un cliente real usándolo a diario.</p>
+        <p>Un punto de venta multi-cliente para bodegas y minimarkets peruanos, con facturación electrónica ante SUNAT. Cada negocio corre su propia instancia aislada — su propia base de datos, su propio dominio — desplegada con un script que yo mismo construí. Lo usan negocios reales en su día a día y tiene más de 500 pruebas automatizadas.</p>
       </div>
 
       <div class="case-meta mono">
@@ -534,17 +534,17 @@
       <div class="section-head">
         <span class="eyebrow mono">Caso de estudio 02</span>
         <h2>Komatsu Logística</h2>
-        <p>Sistema de trazabilidad para el ciclo de vida completo de componentes de maquinaria pesada de minería, construido para Komatsu Mitsui: desde la recepción del componente hasta su despacho, coordinando técnicos internos, control de calidad y proveedores externos de reparación.</p>
+        <p>Sistema de trazabilidad para el ciclo de vida completo de componentes de maquinaria pesada de minería, desarrollado por iniciativa propia como mejora a partir de mi trabajo en logística: desde la recepción del componente hasta su despacho, coordinando técnicos internos, control de calidad y proveedores externos de reparación.</p>
       </div>
 
       <div class="case-meta mono">
-        <div><div class="k">Rol</div><div class="v">Autor único — diseño, backend, frontend, integraciones</div></div>
+        <div><div class="k">Rol</div><div class="v">Desarrollo — diseño, backend, frontend, integraciones</div></div>
         <div><div class="k">Alcance</div><div class="v">15 pasos de trazabilidad · módulo Pañol · OCR</div></div>
         <div><div class="k">Infraestructura</div><div class="v">Docker · Spring Boot · Angular · MySQL</div></div>
       </div>
 
       <div class="case-cta">
-        <span class="note">⚠ Código y datos del cliente bajo confidencialidad — capturas del sistema real abajo, con datos de prueba.</span>
+        <span class="note">⚠ Proyecto de iniciativa propia. El código no es público; las capturas usan datos de prueba.</span>
       </div>
 
       <p class="subhead">Capturas del sistema (datos de prueba)</p>
@@ -673,7 +673,6 @@
 
       <div class="case-cta">
         <a class="btn btn-primary" href="https://autotaller.engsistemas.com" target="_blank" rel="noopener">Ver demo en vivo →</a>
-        <a class="btn btn-ghost" href="https://github.com/Franklin9007/erp-taller-automotriz" target="_blank" rel="noopener">Ver código en GitHub</a>
         <a class="btn btn-ghost" href="https://autotaller-erp.netlify.app" target="_blank" rel="noopener">Landing comercial</a>
       </div>
 
@@ -801,7 +800,6 @@
             </div>
             <div class="proj-links">
               <a href="https://gestionvet-omega.vercel.app/" target="_blank" rel="noopener">Ver demo en vivo →</a>
-              <a href="https://github.com/Franklin9007/gestionvet" target="_blank" rel="noopener">GitHub</a>
             </div>
           </div>
         </article>
@@ -814,6 +812,7 @@
       <div class="foot-band">
         <div class="foot-cta">
           <a class="btn btn-primary" href="https://wa.me/51927222587?text=Hola%20Franklin%2C%20vi%20tu%20portafolio%20y%20quiero%20conversar" target="_blank" rel="noopener">Escribir por WhatsApp →</a>
+          <a class="btn btn-ghost" href="mailto:franklin.gaspar05@gmail.com">franklin.gaspar05@gmail.com</a>
           <a class="btn btn-ghost" href="https://github.com/Franklin9007" target="_blank" rel="noopener">Ver GitHub</a>
         </div>
         <div class="foot-meta mono">
